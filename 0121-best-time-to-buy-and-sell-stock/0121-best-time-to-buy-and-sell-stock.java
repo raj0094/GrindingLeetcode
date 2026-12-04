@@ -13,7 +13,7 @@ class Solution {
         // return maxprofit;
         int n= arr.length;
         if(n <2 ) return 0;
-        if(n  ==2 && arr[1] > arr[0]) return arr[1] - arr[0];
+        // if(n  ==2 && arr[1] > arr[0]) return arr[1] - arr[0];
         int dp[] = new int[n];
        
         int min = Integer.MAX_VALUE; 
